@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#EEF0F3">
+  <meta name="color-scheme" content="light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Petalia — choose flowers by what they mean, arrange them in 3D, write the card and give it.">
+  <title>Petalia · Flowers that speak</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2307060B'/%3E%3Cpath d='M20 9c4 4 4 9 0 13-4-4-4-9 0-13zM9 20c4-4 9-4 13 0-4 4-9 4-13 0zm22 0c-4-4-9-4-13 0 4 4 9 4 13 0zM20 31c4-4 4-9 0-13-4 4-4 9 0 13z' fill='none' stroke='%23E2C27A' stroke-width='1.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Reem+Kufi:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&family=Amiri&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.min.js", "three/addons/": "./vendor/three/addons/" } }</script>
+</head>
+<body>
+  <a id="skip" class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus();">Skip to content</a>
+  <header id="hdr" class="hdr"></header>
+  <main id="main" tabindex="-1"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/data.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/art.js" defer></script>
+  <script type="module" src="js/flora3d.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
